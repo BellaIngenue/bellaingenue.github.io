@@ -16,7 +16,7 @@ gem 'async', '~> 2.46'
 
 gem 'faraday-retry', '~> 2.3', '>= 2.4.0'
 
-gem 'zeitwerk', '~> 2.7', '>= 2.7.4'
+gem 'zeitwerk', '~> 2.8'
 
 gem "nokogiri", ">= 1.18.10"
 
